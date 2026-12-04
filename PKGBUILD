@@ -4,7 +4,7 @@
 
 pkgname=windoesnot-audio
 pkgver=8.3.1
-pkgrel=2
+pkgrel=3
 pkgdesc='Audio effects, equalizer and filters for WinDoesNot'
 arch=(x86_64)
 url='https://github.com/Bennch/windoesnot-audio'
