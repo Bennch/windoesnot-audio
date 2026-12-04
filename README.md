@@ -10,6 +10,8 @@ compressor, limiter, noise reduction for the microphone, convolver and many more
 application through PipeWire. It is a fork of [Easy Effects](https://github.com/wwmm/easyeffects) by
 Wellington Wallace and the Easy Effects team (GPL-3.0-or-later; licence and credits stay).
 
+![WinDoesNot Audio](docs/images/windoesnot-audio.png)
+
 ## What is different from Easy Effects
 
 - Own application identity `me.windoesnot.Audio` (D-Bus names, desktop file, icons) so it can live next to
