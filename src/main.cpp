@@ -431,12 +431,14 @@ int main(int argc, char* argv[]) {
                    QStringLiteral(PROJECT_VERSION), i18n("Global audio effects"), KAboutLicense::GPL_V3,
                    i18n("© 2017-2026 Easy Effects Team"));
 
-  about.addAuthor(i18n("Wellington Wallace"), i18nc("@info:credit", "Developer"),
+  about.addAuthor(i18n("Wellington Wallace"), i18nc("@info:credit", "Easy Effects developer"),
                   QStringLiteral("wellingtonwallace@gmail.com"));
+  about.addAuthor(i18n("WinDoesNot"), i18nc("@info:credit", "Fork maintainer"), QString(),
+                  QStringLiteral("https://github.com/Bennch/windoesnot-audio"));
 
   about.setTranslator(i18nc("NAME OF TRANSLATORS", "Your names"), i18nc("EMAIL OF TRANSLATORS", "Your emails"));
-  about.setBugAddress("https://github.com/wwmm/easyeffects/issues");
-  about.setHomepage("https://github.com/wwmm/easyeffects");
+  about.setBugAddress("https://github.com/Bennch/windoesnot-audio/issues");
+  about.setHomepage("https://github.com/Bennch/windoesnot-audio");
   about.setProgramLogo(APPLICATION_ID);
   about.setDesktopFileName(APPLICATION_ID);
   about.setOrganizationDomain(ORGANIZATION_DOMAIN);

@@ -221,7 +221,7 @@ SystemTrayIcon {
             text: i18nc("Usage guide", "Manual") // qmllint disable
             icon.name: "help-contents-symbolic"
             onTriggered: {
-                Qt.openUrlExternally("https://wwmm.github.io/easyeffects/");
+                Qt.openUrlExternally("https://github.com/Bennch/windoesnot-audio#readme");
             }
         }
 

@@ -1,42 +1,29 @@
-<h2 align="center">
-  <img src="src/contents/icons/com.github.wwmm.easyeffects.svg" alt="Easy Effects icon" width="150" height="150"/>
-  <br>
-  Easy Effects
-</h2>
-
 <p align="center">
-  <strong>Simple audio effects</strong>
+  <img src="docs/brand/windoesnot-logo-dunkel.png#gh-light-mode-only" alt="WinDoesNot" width="320">
+  <img src="docs/brand/windoesnot-logo-hell.png#gh-dark-mode-only" alt="WinDoesNot" width="320">
 </p>
 
-<p align="center">
-  <a href="https://github.com/sponsors/wwmm">
-    <img alt="GitHub Sponsors donation button" src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&link=https://github.com/sponsors/wwmm">
-  </a>
-  <a href="https://liberapay.com/wwmm/donate">
-    <img alt="Liberapay donation button" src="https://img.shields.io/badge/liberapay-donate-green">
-  </a>
-  <a href="https://www.patreon.com/wellingtonwallace?fan_landing=true">
-    <img alt="Patreon donation button" src="https://img.shields.io/badge/patreon-donate-green.svg">
-  </a>
-  <a href="https://www.paypal.com/donate?hosted_button_id=RK723F4EKH2UE">
-    <img alt="PayPal donation button" src="https://img.shields.io/badge/paypal-donate-green.svg">
-  </a>
-</p>
+# WinDoesNot Audio
 
-<br>
+System-wide sound effects for the [WinDoesNot](https://windoesnot.me) desktop: equalizer, bass enhancer,
+compressor, limiter, noise reduction for the microphone, convolver and many more, applied to every
+application through PipeWire. It is a fork of [Easy Effects](https://github.com/wwmm/easyeffects) by
+Wellington Wallace and the Easy Effects team (GPL-3.0-or-later; licence and credits stay).
 
-<p align="center">
-  <a href="https://hosted.weblate.org/engage/easyeffects/">
-    <img alt="Translation status" src="https://hosted.weblate.org/widgets/easyeffects/-/svg-badge.svg"/>
-  </a>
-  <a href="https://github.com/wwmm/easyeffects/actions/workflows/CI.yaml">
-    <img alt="CI status" src="https://github.com/wwmm/easyeffects/actions/workflows/CI.yaml/badge.svg"/>
-  </a>
-</p>
+## What is different from Easy Effects
 
-> [!warning]
->
-> I have nothing to do with the website <https://easyeffects.org/>. It is probably a scam. Be careful! See <https://github.com/wwmm/easyeffects/discussions/5238>
+- Own application identity `me.windoesnot.Audio` (D-Bus names, desktop file, icons) so it can live next to
+  a stock Easy Effects.
+- Follows the desktop settings live: language, light/dark, accent colour (real KDE colour scheme, no palette hack),
+  German interface complete; WinDoesNot wordmark in the header, opens on the players page.
+- Starts as a background service without a window: the volume panel and the media window of the desktop
+  switch the effects on and off and load presets (`easyeffects --service-mode --hide-window`).
+- Upstream CI workflows, donation and sponsor links removed; About, help and bug links point here.
+- Built with generic x86-64 flags so it runs on old CPUs too.
+
+The signal processing is Easy Effects' own. Plugin documentation and the preset format are unchanged.
+
+## Upstream documentation (Easy Effects)
 
 ## History and window preview
 
@@ -132,15 +119,6 @@ Other dependencies include:
 
 </p>
 </details>
-
-## Donate
-
-You can help me to keep developing Easy Effects through donations. Any amount will be greatly appreciated :-)
-
-- [GitHub Sponsors](https://github.com/sponsors/wwmm)
-- [Liberapay](https://liberapay.com/wwmm)
-- [Patreon](https://www.patreon.com/wellingtonwallace?fan_landing=true)
-- [PayPal](https://www.paypal.com/donate?hosted_button_id=RK723F4EKH2UE)
 
 ## Installation
 
